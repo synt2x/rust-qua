@@ -20,10 +20,13 @@
 
 **rust-qua** is a skill for coding agents that holds every Rust task to one bar: idiomatic code, typed errors, real tests, zero clippy warnings and measured performance.
 
-Mention `@rust-qua` in a prompt — the app or feature gets written **in Rust** under the skill's rules:
+Mention `@rust-qua` in a prompt and the result is **Rust only** — wherever you start from:
 
-> **Prompt:** `@rust-qua сделай CLI для заметок с SQLite`
-> **Result:** a Cargo project with typed errors, tests, clean `fmt`/`clippy` and a report of the commands actually run.
+| You bring | What happens |
+| :--- | :--- |
+| **Just an idea** — `@rust-qua сделай CLI для заметок с SQLite` | A new Cargo project from scratch: typed errors, tests, clean `fmt`/`clippy`, a report of the commands actually run. |
+| **An app in Python / JS / Go / C# / Java…** — `@rust-qua перепиши этот проект на Rust` | A full port to Rust: behavior, CLI/API and data formats preserved, parity tests against the original; no Python/Node wrapper left inside. |
+| **Existing Rust code** — `@rust-qua посмотри, что я написал` | Review, tests, clippy/rustfmt or performance work under the same rules. |
 
 It also works without a mention: any Rust code, `Cargo.toml`, clippy warning, failing test or performance question triggers it.
 
@@ -33,6 +36,7 @@ It also works without a mention: any Rust code, `Cargo.toml`, clippy warning, fa
 | :--- | :--- |
 | [`skills/rust-qua/SKILL.md`](skills/rust-qua/SKILL.md) | Routing, `@rust-qua` mode, core rules |
 | [`references/build.md`](skills/rust-qua/references/build.md) | New Rust code: layout, crates, CLI / HTTP / DB / config templates, checklist |
+| [`references/rewrite.md`](skills/rust-qua/references/rewrite.md) | Rewriting an app from Python / JS / Go / C# / Java to Rust: inventory, golden behavior, crate mapping, parity tests |
 | [`references/review.md`](skills/rust-qua/references/review.md) | Review checklist, Rust traps, compiler errors, report template |
 | [`references/tests.md`](skills/rust-qua/references/tests.md) | Unit / integration / async / property / snapshot tests, isolation |
 | [`references/clippy.md`](skills/rust-qua/references/clippy.md) | Flags, common lints and real fixes |
@@ -43,7 +47,7 @@ It also works without a mention: any Rust code, `Cargo.toml`, clippy warning, fa
 
 ## { How it works }
 
-1. **`@rust-qua` = Rust.** The result is written in Rust on Cargo and follows the skill's rules. No switching to another language because it is "shorter".
+1. **`@rust-qua` = Rust only.** The result is written in Rust on Cargo and follows the skill's rules. From an idea — a new Rust app; from another language — a port to Rust with parity tests; never a wrapper around the old code and never a different language because it is "shorter".
 2. **Facts first.** No "compiles", "passes" or "faster" without the command actually run in this project.
 3. **Review «посмотри, что я написал».** Diff plus surrounding code plus real checks; findings ranked `critical` / `major` / `minor` / `nit` with `path:line`, a failure scenario and a minimal fix.
 4. **Tests.** Behaviour and boundaries, not implementation; a bug starts with a failing test.

@@ -1,6 +1,6 @@
 {
   "name": "rust-qua",
-  "description": "Rust skill for AI agents: review, tests, clippy, performance, and building apps in Rust via @rust-qua.",
+  "description": "Rust skill for AI agents: review, tests, clippy, performance, building apps in Rust and rewriting them from other languages via @rust-qua.",
   "owner": {
     "name": "synt2x",
     "url": "https://github.com/synt2x"
@@ -9,7 +9,7 @@
     {
       "name": "rust-qua",
       "source": "./",
-      "description": "Rust skill for AI agents: review, tests, clippy, performance, and building apps in Rust via @rust-qua."
+      "description": "Rust skill for AI agents: review, tests, clippy, performance, building apps in Rust and rewriting them from other languages via @rust-qua."
     }
   ]
 }

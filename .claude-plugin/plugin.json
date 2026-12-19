@@ -1,5 +1,5 @@
 {
   "name": "rust-qua",
-  "description": "Rust skill for AI agents: review, tests, clippy, performance, and building apps in Rust via @rust-qua.",
+  "description": "Rust skill for AI agents: review, tests, clippy, performance, building apps in Rust and rewriting them from other languages via @rust-qua.",
   "version": "0.1.0"
 }
