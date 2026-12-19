@@ -1,15 +1,15 @@
 ---
-name: rust-quality
-description: Проверка и доводка Rust-кода, а также разработка на Rust — ревью того, что написал пользователь, тесты, clippy/rustfmt, производительность. Use whenever Rust code or a Cargo.toml is in play — reviewing a diff ("посмотри, что я написал", "отревьюй"), writing or fixing tests, "почему ругается clippy", "cargo check не проходит", "тормозит / ускорь", refactoring a Rust module, diagnosing borrow-checker, lifetime or Send/Sync errors. When invoked via @rust-quality, the app or feature MUST be written in Rust following this skill's rules. Use even if Rust, Cargo, clippy, tests or performance are only mentioned in passing.
+name: rust-qua
+description: Проверка и доводка Rust-кода, а также разработка на Rust — ревью того, что написал пользователь, тесты, clippy/rustfmt, производительность. Use whenever Rust code or a Cargo.toml is in play — reviewing a diff ("посмотри, что я написал", "отревьюй"), writing or fixing tests, "почему ругается clippy", "cargo check не проходит", "тормозит / ускорь", refactoring a Rust module, diagnosing borrow-checker, lifetime or Send/Sync errors. When invoked via @rust-qua, the app or feature MUST be written in Rust following this skill's rules. Use even if Rust, Cargo, clippy, tests or performance are only mentioned in passing.
 ---
 
 # Rust Quality
 
 Цель — довести Rust-код до состояния, когда он собирается без предупреждений, покрыт осмысленными тестами и не тратит ресурсы зря, не переписав его при этом больше, чем просили.
 
-## Когда скилл подключён через `@rust-quality`
+## Когда скилл подключён через `@rust-qua`
 
-Если пользователь упоминает скилл в промпте (`@rust-quality`, «по скиллу rust-quality»), это означает: **результат пишется на Rust и следует правилам этого скилла**. Приложение, фича, парсер, сервер, CLI, утилита — всё, о чём просит промпт, реализуется на Rust на базе Cargo, с идиоматичным кодом, нормальной обработкой ошибок, тестами и чистыми `fmt`/`clippy`. Не подменяй Rust другим языком или стеком (Python, Go, Node, C#), даже если на нём задача короче; не предлагай «сначала прототип на Python». Если Rust объективно не подходит (платформа не поддерживает, пользователь сам просит другой язык) — скажи об этом до начала работы и предложи вариант. Порядок создания кода — в разделе «Создание и изменение кода» и `references/build.md`.
+Если пользователь упоминает скилл в промпте (`@rust-qua`, «по скиллу rust-qua»), это означает: **результат пишется на Rust и следует правилам этого скилла**. Приложение, фича, парсер, сервер, CLI, утилита — всё, о чём просит промпт, реализуется на Rust на базе Cargo, с идиоматичным кодом, нормальной обработкой ошибок, тестами и чистыми `fmt`/`clippy`. Не подменяй Rust другим языком или стеком (Python, Go, Node, C#), даже если на нём задача короче; не предлагай «сначала прототип на Python». Если Rust объективно не подходит (платформа не поддерживает, пользователь сам просит другой язык) — скажи об этом до начала работы и предложи вариант. Порядок создания кода — в разделе «Создание и изменение кода» и `references/build.md`.
 
 ## Сначала факты
 
@@ -21,7 +21,7 @@ description: Проверка и доводка Rust-кода, а также р�
 
 | Что просит пользователь | Куда идти |
 |---|---|
-| Подключил `@rust-quality`, «сделай на Rust», новое приложение / фича с нуля | раздел «Создание и изменение кода» + `references/build.md` |
+| Подключил `@rust-qua`, «сделай на Rust», новое приложение / фича с нуля | раздел «Создание и изменение кода» + `references/build.md` |
 | «Посмотри, что я написал», ревью diff / PR / файла | раздел «Ревью» ниже + `references/review.md` |
 | «Добавь / почини тесты», «почему тест падает» | `references/tests.md` |
 | «Почини clippy / предупреждения / fmt» | `references/clippy.md` |
