@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="rust-qua — терминальный баннер" width="100%" />
+  <img src="assets/banner.png" alt="rust-qua — оранжево-зелёный баннер" width="100%" />
 </div>
 
 <p align="center">
@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/agents-OpenCode%20%7C%20Claude%20Code-8A2BE2?style=for-the-badge" alt="OpenCode и Claude Code" />
-  <img src="https://img.shields.io/badge/license-MIT-3DDC84?style=for-the-badge" alt="MIT" />
+  <img src="https://img.shields.io/badge/Rust-1D211B?style=for-the-badge&logo=rust&logoColor=FF9D65" alt="Rust" />
+  <img src="https://img.shields.io/badge/agents-OpenCode%20%7C%20Claude%20Code-1D211B?style=for-the-badge&logo=claude&logoColor=3DDC84" alt="OpenCode и Claude Code" />
+  <img src="https://img.shields.io/badge/license-MIT-1D211B?style=for-the-badge&logo=opensourceinitiative&logoColor=3DDC84" alt="MIT" />
 </p>
 
 ## { Что это }
