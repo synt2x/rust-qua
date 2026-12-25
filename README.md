@@ -2,9 +2,6 @@
   <img src="assets/banner.png" alt="rust-qua — orange and green banner" width="100%" />
 </div>
 
-<p align="center">
-  <strong>English</strong> · <a href="README.ru.md">Русский</a>
-</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1400&color=3DDC84&center=true&vCenter=true&width=820&lines=Write+%40rust-qua+in+the+prompt.+Get+Rust.;Reviewed.+Tested.+Clippy-clean.;Measured+before+it+is+called+fast." alt="Typing SVG" />
